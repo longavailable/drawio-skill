@@ -130,6 +130,11 @@ Download `.deb` or `.rpm` from: https://github.com/jgraph/drawio-desktop/release
 sudo apt install xvfb  # Debian/Ubuntu
 xvfb-run -a drawio --version
 ```
+Headless export (required on Linux servers without display), disable GPU
+```
+xvfb-run -a drawio --no-sandbox --disable-gpu --disable-software-rasterizer --version
+```
+
 
 | Platform | Extra step |
 |----------|------------|
