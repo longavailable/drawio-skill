@@ -46,6 +46,9 @@ draw.io --version
 
 # Linux
 draw.io --version
+
+# Linux server without display
+xvfb-run -a drawio --no-sandbox --disable-gpu --disable-software-rasterizer --version
 ```
 
 Install draw.io desktop if missing:
